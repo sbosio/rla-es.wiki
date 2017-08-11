@@ -38,7 +38,7 @@ La mayoría de este proceso sólo puede seguirse por miembros del proyecto con l
 Actualmente, solo sabemos con seguridad que se esté generando a partir del proyecto RLA-ES el XPI de la [versión es-ES](https://addons.mozilla.org/es/firefox/addon/spanish-spain-dictionary/). Para generar una nueva versión del complemento hay que hacer lo siguiente:
 
 * Obtener el XPI de una versión anterior y descomprimirlo en un directorio, al que nos referiremos con el nombre `xpi-es-CD`.
-* Generar la extensión LibreOffice para la variante correspondiente desde el directorio del repositorio `ortograf/herramientas`, con la orden `./make-dict.sh -c -l es-CD`.
+* Generar la extensión LibreOffice para la variante correspondiente desde el directorio del repositorio `ortograf/herramientas`, con la orden `./make_dict.sh -c -l es-CD`.
 * Eso generará en el mismo directorio el archivo `es_CD.oxt`.
 * Abrir `es_CD.oxt` con el gestor de archivadores (es un ZIP renombrado).
 * Extraer los archivos `Changelog.txt`, `es_CD.aff` y `es_CD.dic` y situarlos en `xpi-es-CD/dictionaries/`, sustituyendo el subrayado (`_`) por guion medio (`-`).
