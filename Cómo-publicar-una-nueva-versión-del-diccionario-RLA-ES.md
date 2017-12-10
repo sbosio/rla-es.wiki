@@ -35,7 +35,7 @@ La mayoría de este proceso sólo puede seguirse por miembros del proyecto con l
 
 # Pasos para generar y subir la extensión a Mozilla Add-ons #
 
-Actualmente, solo sabemos con seguridad que se esté generando a partir del proyecto RLA-ES el XPI de la [versión es-ES](https://addons.mozilla.org/es/firefox/addon/spanish-spain-dictionary/). Para generar una nueva versión del complemento hay que hacer lo siguiente:
+Actualmente, sabemos con seguridad que se están generando a partir del proyecto RLA-ES los XPI de las versiones [es-AR](https://addons.mozilla.org/ES/firefox/addon/diccionario-espa%C3%B1ol-argentina/), [es-CL](https://addons.mozilla.org/ES/firefox/addon/diccionario-de-espa%C3%B1ol-chile/), [es-ES](https://addons.mozilla.org/es/firefox/addon/spanish-spain-dictionary/) y [es-MX](https://addons.mozilla.org/ES/firefox/addon/spanish-mexico-dictionary/). Para generar una nueva versión del complemento hay que hacer lo siguiente:
 
 * Obtener el XPI de una versión anterior y descomprimirlo en un directorio, al que nos referiremos con el nombre `xpi-es-CD`.
 * Generar la extensión LibreOffice para la variante correspondiente desde el directorio del repositorio `ortograf/herramientas`, con la orden `./make_dict.sh -c -l es-CD`.
