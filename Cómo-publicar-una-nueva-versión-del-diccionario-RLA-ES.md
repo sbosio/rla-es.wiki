@@ -47,3 +47,20 @@ Actualmente, sabemos con seguridad que se están generando a partir del proyecto
 * Editar `install.js` e `install.rdf` en `xpi-es-CD` para cambiar los números de versión y de compatibilidad. Para cualquier versión publicada de Firefox (p.e.: Firefox 38.0.1), el número de versión para Firefox de escritorio, Firefox para Android y Thunderbird que hay que indicar es el número de versión mayor incrementado en 2 y seguido de asterisco (p.e.: 40.*), con el fin de cubrir la versión del canal Aurora. Para SeaMonkey, que lleva un esquema de numeración retrasado en 3 respecto a Firefox, el número máximo es, por tanto, 1 menos que el número de Firefox (p.e.: 36.*) para cubrir la versión del canal Aurora.
 * Generar el XPI con la orden `zip -r ../spellcheck-es-ES-1.99.xpi *` ejecutada desde el directorio `xpi-es-CD`.
 * Conectarse al listado de envíos de [Mozilla Add-ons](https://addons.mozilla.org/es/developers/addons) para añadir la nueva versión.
+
+# Pasos para actualizar distros Linux:
+
+## Fedora / CentOS:
+
+- Fork de https://src.fedoraproject.org/rpms/hunspell-es/ 
+- PR al estilo de https://src.fedoraproject.org/rpms/hunspell-es/pull-request/1
+
+Contacto: @olea
+
+## Debian
+
+- (Por hacer)
+
+## OpenSUSE
+
+- (Por hacer)
