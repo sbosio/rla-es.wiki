@@ -50,10 +50,18 @@ Actualmente, sabemos con seguridad que se están generando a partir del proyecto
 
 # Pasos para actualizar distros Linux:
 
-## Fedora / CentOS:
+## Fedora / CentOS / RHEL
 
-- Fork de https://src.fedoraproject.org/rpms/hunspell-es/ 
-- PR al estilo de https://src.fedoraproject.org/rpms/hunspell-es/pull-request/1
+- Para subir actualizaciones a esta familia de distribuciones Linux debemos acudir a la comunidad [Fedora](https://fedoraproject.org/). Las nuevas versiones de RHEL se alimentan de los trabajos en Fedora. Las versiones de CentOS son recompilaciones comunitarias de RHEL sin modificaciones mayores más allá de retirar marcas y referencias de producto de Red Hat. Las actualizaciones en Fedora pueden ser inmediatas, pero la propagación de las actualizaciones a RHEL/CentOS puede demorar muchísimo tiempo.
+
+- RLA-ES es manejado en los siguientes repositorios:
+  - https://src.fedoraproject.org/rpms/hunspell-es/ 
+  - https://src.fedoraproject.org/rpms/hyphen-es
+  - https://src.fedoraproject.org/rpms/mythes-es
+
+- Para cada cual, y para cada nueva versión, debe realizarse un fork + pull-request al estilo de https://src.fedoraproject.org/rpms/hunspell-es/pull-request/1
+- parece obvio que si en una nueva versión del corrector no hay cambios en los contenidos de hyphen-es o mythes-es no sería preciso actualizar estos respectivos paquetes
+- en teoría todo el proceso de creación de forks+PR estaría accesible a cualquier usuario dispuesto a [crear una cuenta Fedora (FAS)](https://admin.fedoraproject.org/accounts/).
 
 Contacto: @olea
 
