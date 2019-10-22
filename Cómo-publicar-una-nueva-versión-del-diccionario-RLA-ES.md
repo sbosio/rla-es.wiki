@@ -33,8 +33,9 @@ La mayoría de este proceso sólo puede seguirse por miembros del proyecto con l
 * [Preparar un parche en Gerrit](https://wiki.documentfoundation.org/Development/gerrit) con la versión es_ANY.oxt.
   * La URL, para poder clonar el repositorio de diccionarios, es `git clone ssh://GerritUser@gerrit.libreoffice.org:29418/dictionaries`, donde GerritUser es un usuario que nos habremos creado en [gerrit](https://gerrit.libreoffice.org/). Hay que añadir un Git Hook para que se genere un changeset-id automáticamente, lo cual se hace situándose dentro del directorio del repositorio (`dictionaries`) y escribiendo `gitdir=$(git rev-parse --git-dir); scp -p -P 29418 GerritUser@gerrit.libreoffice.org:hooks/commit-msg ${gitdir}/hooks/` (ojo a la sustitución de GerritUser). Si el repositorio ya estaba clonado de veces anteriores, las órdenes serían `git pull` seguido de `git rebase -i` y, si es necesario (lo dirá el resultado de la orden anterior), `git rebase --continue`.
   * Luego se modifican o sustituyen los archivos con los de es_ANY.oxt. En concreto:
-    * En description.xml basta con actualizar el número de versión (hay demasiadas diferencias entre la versión del repositorio de LibreOffice y la del OXT).
+    * El archivo description.xml se actualiza manualmente con el número de versión (hay demasiadas diferencias entre la versión del repositorio de LibreOffice y la del OXT).
     * El archivo dictionaries.xcu no requiere actualización.
+    * El archivo package_decription.txt se actualiza manualmente con el número de versión.
     * El archivo README_es_ANY.txt del repositorio se sustituye con README.txt del OXT.
     * El archivo README_hyph_es_ANY.txt del repositorio se sustituye con el archivo del mismo nombre del OXT.
     * El archivo README_th_es_ANY.txt del repositorio se sustituye con README_th_es_ES.txt del OXT.
