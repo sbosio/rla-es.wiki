@@ -15,7 +15,7 @@ Si deseas utilizar la última versión del diccionario corrector, deberás clona
 ### Informar de palabras faltantes u otros errores
 Lo más fácil es informando las palabras que faltan u otros errores que encuentres en el uso del corrector ortográfico. Por favor, ten en cuenta que el proyecto RLA-ES sólo consiste en la recopilación de lemas en español y no tiene nada que ver con el motor de comprobación ortográfica de Hunspell, que es el software encargado de analizar textos ortográficamente haciendo uso de diccionarios como el que preparamos en RLA-ES.
 
-Para informarnos de las palabras que faltan, tienes que poseer una cuenta en GitHub y crear un registro (un _issue_ en la terminología de la mayoría de los gestores de proyectos de código abierto) indicando el problema.
+Para informarnos de las palabras que faltan, tienes que poseer una cuenta en GitHub y [crear un registro](https://github.com/sbosio/rla-es/issues/new) (un _issue_ en la terminología de la mayoría de los gestores de proyectos de código abierto) indicando el problema.
 
 #### Criterios usados para admitir palabras
 No todas las palabras pueden incluirse en el corrector ortográfico, como es lógico. En general, se añaden todas las palabras admitidas por el Diccionario de la Lengua Española de la RAE. Si la definición establece que su uso está limitado a algunas localizaciones, la palabra se añadirá solo en ellas.
