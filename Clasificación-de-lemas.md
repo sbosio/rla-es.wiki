@@ -17,10 +17,16 @@ Los lemas en este proyecto se pueden clasificar inicialmente en dos grandes cate
   + Diccionarios de las respectivas academias regionales.  
   + Fundación del español urgente ([Fundéu](http://www.fundeu.es/) BBVA): Fundación promovida por la Agencia Efe, patrocinada por BBVA y asesorada por la RAE, cuyo objetivo es el buen uso del español en los medios de comunicación.  
   + [Wikilengua](http://www.wikilengua.org) del español: Sitio abierto y participativo para compartir información práctica sobre la norma, el uso y el estilo del español y un medio para reflejar la diversidad de una lengua hablada por cientos de millones de personas. Desarrollado por Fundéu. Usar con precaución.
-  + [Wikcionario](http://es.wiktionary.org/) en español: El diccionario en castellano de contenido libre de la Fundación Wikimedia. Usar con precaución.  
+  + [Wikcionario](http://es.wiktionary.org/) en español: la base de datos enlazados libres de la Fundación Wikimedia que puede ser muy interesante para generar vocabularios controlados.
+ Usar con precaución.  
   + [Wikipedia](https://es.wikipedia.org) en español: La enciclopedia libre de la Fundación Wikimedia. Usar con precaución.  
+  + [Wikidata](https://wikidata.org): la base de datos enlazados de la Fundación Wikimedia, una fuente interesante para extraer listas de palabras. Usar con precaución.  
   + Diccionarios técnicos: Apropiados para recolectar lemas de distintas especialidades. Usar con precaución.  
-+ Directorio `toponimos`: Los topónimos son tipos de nombres propios asociados a lugares geográficos y por ende no se consideran como parte de los lemas `RAE` o `noRAE`. Se recomienda consultar los registros oficiales de cada país para la elaboración y actualización de los topónimos según la localización. Para la discusión necesaria sobre la adición de topónimos remitirse a [Topónimos en el diccionario](https://github.com/sbosio/rla-es/wiki/Top%C3%B3nimos-en-el-diccionario) y los reportes [#38](https://github.com/sbosio/rla-es/issues/38) y [#81](https://github.com/sbosio/rla-es/issues/81).  
++ Directorio `toponimos`: Los topónimos son tipos de nombres propios asociados a lugares geográficos y por ende no se consideran como parte de los lemas `RAE` o `noRAE`. Se recomienda consultar los registros oficiales de cada país para la elaboración y actualización de los topónimos según la localización. Para la discusión necesaria sobre la adición de topónimos remitirse a [Topónimos en el diccionario](https://github.com/sbosio/rla-es/wiki/Top%C3%B3nimos-en-el-diccionario) y los reportes [#38](https://github.com/sbosio/rla-es/issues/38) y [#81](https://github.com/sbosio/rla-es/issues/81). Algunas posibles fuentes de topónimos:
+  + listados de instituciones públicas (demográficos, administrativos, geográficos, etc), teóricamente de muy alta fiabilidad pero a veces ofrecen algunos datos inexactos o no 100% congruentes con otras fuentes;
+  + [OpenStreetMap](https://openstreetmap.org): el mapa internacional confeccionado con datos libres. Según la región los datos pueden tener grados variables de fiabilidad;
+  + [Wikidata](https://wikidata.org): también contiene topónimos internacionales e internacionalizados. Usar con precaución, especialmente con datos extraídos automáticamente Geonames;
+  + [Geonames](https://www.geonames.org/) es una base de datos geográficos internacional. Debe usarse con mucha precaución porque está mantenida automáticamente y puede ofrecer datos inexactos. 
 
 # Distribución geográfica de uso
 
