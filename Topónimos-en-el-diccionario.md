@@ -31,3 +31,4 @@ Tobago     # Trinidad y Tobago
 ## Fuentes
 
 * Discusión en el [_issue_ #38](https://github.com/sbosio/rla-es/issues/38)
+* Referencias en [nuestro wiki](https://github.com/sbosio/rla-es/wiki/Clasificaci%C3%B3n-de-lemas#fuente-de-los-lemas)
