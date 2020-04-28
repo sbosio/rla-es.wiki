@@ -26,7 +26,7 @@ Los lemas en este proyecto se pueden clasificar inicialmente en dos grandes cate
 
 No todos los vocablos (lemas) de la lengua española tienen un uso universal así puedan ser entendidos eventualmente. Si un lema es de uso "global" en la lengua española, se ubicará en los archivos que hay inmediatamente bajo los directorios mencionados en la clasificación anterior (`RAE/*.txt`, `noRAE/*.txt` y `toponimos/*.txt`).  
 
-Si el lema posee un uso regional, este deberá ubicarse en los directorios `l10n/es_XX` que se encontrarán bajo los directorios mencionados anteriormente. Aquí, `XX` debe ser reemplazado por código de países según la norma ISO 3166-1 alfa-2 (sistema de código de dos letras). A continuación la equivalencia correspondiente según las abreviaturas o formas [recopiladas en DLE](http://www.rae.es/publicaciones/22-dialectalismos-espanoles-y-voces-de-america-y-filipinas) y DAmer.  
+Si el lema posee un uso regional, este deberá ubicarse en los directorios `l10n/es_XX` que se encontrarán bajo los directorios mencionados anteriormente. Aquí, `XX` debe ser reemplazado por el código asociado a la región, en general país, registrado en el [Unicode Common Locale Data Repository (CLDR)](http://cldr.unicode.org/). A continuación la equivalencia correspondiente según las abreviaturas o formas [recopiladas en DLE](http://www.rae.es/publicaciones/22-dialectalismos-espanoles-y-voces-de-america-y-filipinas) y DAmer.  
 
 | País | DLE | DAmer | `XX` |  
 |:---|:---:|:---:|:---:|  
@@ -42,6 +42,7 @@ Si el lema posee un uso regional, este deberá ubicarse en los directorios `l10n
 | Estados Unidos | EE. UU. | EU | US |  
 | Filipinas | Filip. |  | PH |  
 | Guatemala | Guat. | Gu | GT |  
+| Guinea Ecuatorial| | GQ |
 | Honduras | Hond. | Ho | HN |  
 | México | Méx. | Mx | MX |  
 | Nicaragua | Nic. | Ni | NI |  
