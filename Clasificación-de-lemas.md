@@ -48,7 +48,7 @@ Si el lema posee un uso regional, este deberá ubicarse en los directorios `l10n
 | Estados Unidos | EE. UU. | EU | US |  
 | Filipinas | Filip. |  | PH |  
 | Guatemala | Guat. | Gu | GT |  
-| Guinea Ecuatorial| | GQ |
+| Guinea Ecuatorial| | | GQ |
 | Honduras | Hond. | Ho | HN |  
 | México | Méx. | Mx | MX |  
 | Nicaragua | Nic. | Ni | NI |  
