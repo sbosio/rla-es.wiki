@@ -34,7 +34,7 @@ La mayoría de este proceso sólo puede seguirse por miembros del proyecto con l
   * Luego se modifican o sustituyen los archivos con los de es_ANY.oxt. En concreto:
     * El archivo description.xml se actualiza manualmente con el número de versión (hay demasiadas diferencias entre la versión del repositorio de LibreOffice y la del OXT).
     * El archivo dictionaries.xcu no requiere actualización.
-    * El archivo package_decription.txt se actualiza manualmente con el número de versión.
+    * El archivo package_description.txt se actualiza manualmente con el número de versión.
     * El archivo README_es_ANY.txt del repositorio se sustituye con README.txt del OXT.
     * El archivo README_hyph_es_ANY.txt del repositorio se sustituye con el archivo del mismo nombre del OXT.
     * El archivo README_th_es_ANY.txt del repositorio se sustituye con README_th_es_ES.txt del OXT.
