@@ -23,7 +23,7 @@ La mayoría de este proceso sólo puede seguirse por miembros del proyecto con l
 
 # Pasos para subir la extensión a OpenOffice.org #
 
-* Subir los OXT al [catálogo de extensiones de OpenOffice.org](https://extensions.libreoffice.org/extension-center/spanish-dictionaries).
+* Subir los OXT al [catálogo de extensiones de OpenOffice.org](https://extensions.openoffice.org/en/search?f%5B0%5D=field_project_tags%3A157). Las distintas variantes regionales (y también la general) deben tener su propia extensión en el catálogo. Si no existe aún (faltan bastantes), crea un _issue_ aquí para pedirlo e indica si estarías dispuesto a encargarte a largo plazo de subir las nuevas versiones.
 * Escribir a la [lista L10n de OpenOffice.org](http://openoffice.apache.org/mailing-lists.html#localization-mailing-list-public) anunciando la disponibilidad de los archivos en el catálogo de OpenOffice.org (no aceptan servidores de archivos externos).
 
 # Pasos para subir la extensión a LibreOffice #
