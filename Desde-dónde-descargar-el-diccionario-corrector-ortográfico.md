@@ -10,6 +10,19 @@ En muchas distribuciones de software se incluye en el respectivo paquete para id
 
 * [Todas las localizaciones](https://extensions.libreoffice.org/extensions/spanish-dictionaries)
 
+
+# Mozilla
+
+* [Argentina](https://addons.mozilla.org/es/firefox/addon/diccionario-espa%C3%B1ol-argentina/)
+* [Colombia](https://addons.mozilla.org/es/firefox/addon/diccionario-mozilla-es-co/)
+* [España](https://addons.mozilla.org/es/firefox/addon/diccionario-de-espa%C3%B1ol-espa%C3%B1a/)
+* [México](https://addons.mozilla.org/es/firefox/addon/spanish-mexico-dictionary/)
+
+# Distribuciones Linux
+
+Hunspell es la tecnología de referencia para los correctores ortográficos en las distribuciones Linux más populares. La configuración esperada es que encuentre el corrector ortográfico _RLA-ES_ disponible para instalar a través de los canales oficiales de su distribución (en un paquete con un nombre similar a hunspell-es) y perfectamente integrado en el sistema operativo con las herramientas ofimáticas y los escritorios gráficos más populares.
+
+
 # Apache OpenOffice
 
 * [Argentina](http://extensions.openoffice.org/en/project/diccionario-de-correccion-ortografica-separacion-silabica-y-sinonimos-en-espanol-argentina)
@@ -33,14 +46,3 @@ En muchas distribuciones de software se incluye en el respectivo paquete para id
 * [República Dominicana](http://extensions.openoffice.org/en/project/diccionario-de-correccion-ortografica-separacion-silabica-y-sinonimos-en-espanol-republica)
 * [Uruguay](http://extensions.openoffice.org/en/project/diccionario-de-correccion-ortografica-separacion-silabica-y-sinonimos-en-espanol-uruguay)
 * [Venezuela](http://extensions.openoffice.org/en/project/diccionario-de-correccion-ortografica-separacion-silabica-y-sinonimos-en-espanol-venezuela)
-
-# Mozilla
-
-* [Argentina](https://addons.mozilla.org/es/firefox/addon/diccionario-espa%C3%B1ol-argentina/)
-* [Colombia](https://addons.mozilla.org/es/firefox/addon/diccionario-mozilla-es-co/)
-* [España](https://addons.mozilla.org/es/firefox/addon/diccionario-de-espa%C3%B1ol-espa%C3%B1a/)
-* [México](https://addons.mozilla.org/es/firefox/addon/spanish-mexico-dictionary/)
-
-# Distribuciones Linux
-
-Hunspell es la tecnología de referencia para los correctores ortográficos en las distribuciones Linux más populares. La configuración esperada es que encuentre el corrector ortográfico _RLA-ES_ disponible para instalar a través de los canales oficiales de su distribución (en un paquete con un nombre similar a hunspell-es) y perfectamente integrado en el sistema operativo con las herramientas ofimáticas y los escritorios gráficos más populares.
