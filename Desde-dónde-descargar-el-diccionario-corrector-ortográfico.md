@@ -1,6 +1,10 @@
+# Desde este repositorio
 
-Puedes encontrar los diccionarios en los repositorios de extensiones o
-complementos de cada aplicación.
+Todos los diccionarios para LibreOffice, Firefox o compatibles pueden descargarse directamente desde https://github.com/sbosio/rla-es/releases/latest
+
+# De serie
+
+En muchas distribuciones de software se incluye en el respectivo paquete para idioma español.
 
 # LibreOffice
 
