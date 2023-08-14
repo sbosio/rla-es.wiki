@@ -111,7 +111,7 @@ La clasificación de los lemas de nombres según el género lleva al uso de cinc
 + `NombresComunes.txt`: Son los lemas de nombres cuya acepción corresponde a los dos géneros sin presentar morfema de género y cuyo uso aplica para personas. Figuran con la abreviatura "_m. y f._". pero el lema no indica la variación del morfema.  
 + `NombresAmbiguos.txt`: Son los lemas de nombres cuya acepción corresponde a los dos géneros sin presentar morfema de género y cuyo uso aplica para cosas y conceptos. Figuran con la abreviatura "_m. o f._".  
 
-Los últimos tres casos figuran en las acepciones del DLE como "_m. y f._" (en DAmer "_m-f_") y distinguir el archivo depende del contexto del significa y de la indicación del lema (si hay indicación de morfema de género).  
+Los últimos tres casos figuran en las acepciones del DLE como "_m. y f._" (en DAmer "_m-f_") y distinguir el archivo depende del contexto del significado y de la indicación del lema (si hay indicación de morfema de género).  
 
 De los cinco archivos de nombres, solo en el archivo de `NombresMasculinosFemeninos.txt` debe figurar la bandera `G`, la cual debe estar en todos sus lemas.  
 
