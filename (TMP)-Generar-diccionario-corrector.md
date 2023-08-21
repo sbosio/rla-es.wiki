@@ -103,7 +103,7 @@ es es_AR es_BO es_CL es_CO es_CR es_CU es_DO es_EC es_ES es_GQ es_GT es_HN es_MX
 
 En función de las opciones elegidas la herramienta puede elegir una variante particular o todas. En cualquier caso siempre creará ambos empaquetados OXT (LibreOffice y compatibles) XPI (Mozilla y compatibles). La única diferencia importante entre ambos formatos es que el paquete OXT también incluye reglas de separación silábica y sinónimos. Los productos creados estarán disponible en la carpeta ```productos/```.
 
-# Ejemplo de creación de un sólo diccionario
+## Ejemplo de creación de un sólo diccionario
 
 Creación del diccionario para México (es_MX):
 
@@ -125,7 +125,7 @@ Proceso finalizado.
 ```
 Los dos ficheros están disponibles en la carpeta ```productos/```.
 
-# Creación de todos los diccionarios
+## Creación de todos los diccionarios
 
 Sencillamente:
 ```
@@ -133,6 +133,24 @@ herramientas/make_dict.sh --todas
 ```
 
 Y, de nuevo, todos los ficheros estarán disponibles en  ```productos/```.
+
+# Cómo probar un diccionario 
+
+Durante el desarrollo nos interesa comprobar que los diccionarios funcionan según lo esperado. Una aproximación puede ser instalar la extensión en LibreOffice y comprobar en un documento el comportamiento del corrector. Otra aproximación es hacerlo directamente en la línea de órdenes con la herramienta ```hunspell```.
+
+Primero hay que extraer el diccionario para que pueda ser manejado por ```hunspell```:
+
+```
+unzip productos/es_MX.xpi *aff *dic -d tmp
+```
+
+Después preparamos un fichero de texto puro, con cualquier editor, que contenga las palabras o textos a usar en la prueba y que puede llamarse, por ejemplo, ```prueba.txt```.
+
+```
+hunspell -d tmp/dictionaries/es-MX -l prueba.txt
+```
+
+Así invocado hunspell sólo devolverá las palabras que no reconozca en el diccionario elegido. El procedimiento puede aplicarse a cualquier variante idiomática.
 
 # Ejemplo de sesión de publicación de nueva edición de los diccionarios
 
