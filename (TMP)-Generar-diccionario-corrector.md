@@ -1,5 +1,7 @@
 Este instructivo está escrito para sistemas operativos GNU/Linux, dado que las herramientas son scripts escritos en Bash.
 
+El público objetivo son los miembros del equipo de desarrollo y cualquier persona que desee participar directamente en los [detalles técnicos del mantenimiento de los diccionarios](https://github.com/sbosio/rla-es/wiki/C%C3%B3mo-colaborar-con-RLA-ES-y-con-el-corrector-ortogr%C3%A1fico#examinar-los-afijos-y-sugerir-los-que-deben-aplicarse-a-cada-palabra). 
+
 Para empezar a trabajar necesitas una copia local del repositorio de trabajo del proyecto:
 
 ```
