@@ -14,6 +14,7 @@ Si ya tienes una copia local debes asegurarte de estar a la última versión y n
 cd rla-es
 git fetch
 git checkout master
+git pull
 ```
 
 La herramienta básica es el script bash ```herramientas/make_dict.sh```:
@@ -85,9 +86,53 @@ LO_DICTIONARIES_GIT="/home/olea/git/libreoffice-dictionaries/dictionaries/"
 ```
 Las variables ```CORRECTOR```, ```SEPARACION```, ```SINONIMOS``` son necesarias porque son productos con orígenes diferentes y acarrean su propia nomenclatura de versiones.
 
-La variable ```LO_DICTIRIONARIES_GIT``` sólo es necesaria para mandar contribuciones al repositorio de diccionarios de LibreOffice. Si sólo quieres colaborar internamente con RLA-ES no necesitas configurarla.
+La variable ```LO_DICTIONARIES_GIT``` sólo es necesaria para mandar contribuciones al repositorio de diccionarios de LibreOffice. Si sólo quieres colaborar internamente con RLA-ES no necesitas configurarla.
 
 Puedes crear el fichero ```.versiones.cfg``` con la orden ```herramientas/make_dict.sh --configurar```.
+
+# Generación del diccionario
+
+Nuestro corrector ortográfico está disponible para cada [código CLDR](https://cldr.unicode.org/) del español. Para conocer los códigos:
+
+```
+$ herramientas/make_dict.sh --listado-regiones
+
+Códigos CLDR de las variantes del español contempladas:
+es es_AR es_BO es_CL es_CO es_CR es_CU es_DO es_EC es_ES es_GQ es_GT es_HN es_MX es_NI es_PA es_PE es_PH es_PR es_PY es_SV es_US es_UY es_VE
+```
+
+En función de las opciones elegidas la herramienta puede elegir una variante particular o todas. En cualquier caso siempre creará ambos empaquetados OXT (LibreOffice y compatibles) XPI (Mozilla y compatibles). La única diferencia importante entre ambos formatos es que el paquete OXT también incluye reglas de separación silábica y sinónimos. Los productos creados estarán disponible en la carpeta ```productos/```.
+
+# Ejemplo de creación de un sólo diccionario
+
+Creación del diccionario para México (es_MX):
+
+```
+$ herramientas/make_dict.sh --localizacion es_MX
+La configuración actual del proyecto en el fichero .versiones.cfg:
+Corrector: 2.8
+Separación: 0.2
+Sinónimos: 24/02/2013
+Repositorio «dictionaries» de LibreOffice: /home/olea/git/libreoffice-dictionaries/dictionaries/
+¿La configuración es correcta? (s/n): s
+Creando un diccionario para la localización 'es_MX'...
+Creando el fichero de afijos:
+¡listo!
+Creando la lista de lemas etiquetados... ¡listo!
+Creando /home/olea/git/rla-es/productos/es_MX.oxt ¡listo!
+Creando /home/olea/git/rla-es/productos/es_MX.xpi ¡listo!
+Proceso finalizado.
+```
+Los dos ficheros están disponibles en la carpeta ```productos/```.
+
+# Creación de todos los diccionarios
+
+Sencillamente:
+```
+herramientas/make_dict.sh --todas
+```
+
+Y, de nuevo, todos los ficheros estarán disponibles en  ```productos/```.
 
 # Ejemplo de sesión de publicación de nueva edición de los diccionarios
 
