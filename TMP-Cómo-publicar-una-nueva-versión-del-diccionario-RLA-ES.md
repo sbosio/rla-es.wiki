@@ -1,22 +1,60 @@
 # Introducción #
 
-La mayoría de este proceso sólo puede seguirse por miembros del proyecto con los permisos suficientes y cuentas en los sitios de extensiones de LibreOffice, OpenOffice y Mozilla. Por favor, para evitar duplicidades en esos sitios, no intentes llevar a cabo estos pasos por tu cuenta sin antes contactar con miembros de este proyecto y obtener respuesta nuestra en un plazo razonable.
+La mayoría de este proceso sólo puede seguirse por miembros del proyecto con los permisos suficientes y cuentas en los sitios de extensiones de LibreOffice, OpenOffice y Mozilla. Por favor, para evitar duplicidades en esos sitios, no intentes llevar a cabo estos pasos por tu cuenta sin antes contactar con los miembros del proyecto.
 
-# Lista de pasos previos para publicar una versión del diccionario RLA-ES #
+# Lista de pasos previos para publicar una versión del diccionario RLA-ES
 
 ## Corrector ortográfico (hunspell-es)
 
-* Se parte de una situación del diccionario en ```ortografia/palabras``` que se considera apta para publicar una nueva versión del diccionario, con todos los cambios subidos al repositorio oficial.
+Hoy día el mantenimiento activo está, desgraciadamente, centrado en el corrector ortográfico, también conocido como `hunspell-es`.
 
-* Actualizar el número de versión y la fecha de descarga del fichero de sinónimos en el ficheros de configuración `.versiones.cfg`, lo cual se puede hacer con la orden ```herramientas/make_dict.sh -c```, ejecutada desde el sitio raíz del repositorio. En caso de que en algún momento fuese necesario modificar la estructura del archivo description.xml, hay información técnica disponible en el [sitio de OpenOffice.org](https://wiki.openoffice.org/wiki/Documentation/DevGuide/Extensions/description.xml). Por el momento, no hay documentación específica correspondiente al proyecto LibreOffice.
-* Actualizar el fichero ```Changelog.txt``` en la misma carpeta con los cambios producidos más relevantes y subir los cambios al repositorio oficial.
-* Una vez se esté seguro de que el repositorio está en el estado correcto para publicar la versión, hay que etiquetarla. La orden es `git tag -a vM.n.p`, donde `M` es el número de versión mayor y `n` el número de versión menor, siendo `p` un número de parcheo opcional (hasta ahora no lo hemos usado). Puede ejecutarse en este momento, o realizar antes el siguiente paso (generar uno o varios OXT) para probar los complementos. No olvidar subir los cambios al repositorio master, para lo cual hace falta una orden especial, ya que por defecto git push no sube las etiquetas: hay que escribir `git push origin <nombre_etiqueta>` (p.e.: `git push origin v2.0`).
-* Generar los OXT (OpenOffice.org versión 3) y los XPI (Mozilla Firefox y Thunderbird) de todas las variantes de idioma usando `ortograf/herramientas/make_dict.sh -t`.
+En general, el procedimiento de publicación de una nueva versión está dirigido por @RickieES.
+
+Se parte de una situación del diccionario (`ortografia/palabras`) que se considera apta para publicar en una nueva versión con todos los cambios incorporados al repositorio oficial.
+
+Hay que actualizar el número de versión y el resto de la configuración en el fichero `rla-es/.versiones.cfg`. Puede hacerse a mano o usar el asistente:
+
+```
+cd rla-es/
+herramientas/make_dict.sh--configurar
+```
+
+El número de versión tiene la forma `vM.n.p`, donde `M` es el número de versión mayor y `n` el número de versión menor, siendo `p` un número de parcheo opcional. Casi nunca usamos `p`.
+
+A continuación debemos actualizar el fichero ```Changelog.txt``` con nuestro editor de textos favorito. Para preparar el contenido podemos recuperar información del histórico de git con el asistente:
+
+```
+cd rla-es/
+herramientas/make_dict.sh --changelog
+```
+
+La publicación de la versión, propiamente dicha, tiene lugar en el repositorio git y se realiza automáticamente con:
+
+```
+cd rla-es/
+herramientas/make_dict.sh --publicar-version
+```
+
+Ahora todos los cambios habrán quedado [publicados en Github](https://github.com/sbosio/rla-es/tags).
+
+Y creamos todos los productos finales de la versión (ficheros `oxt` y `xpi`) de todas las variantes dialectales:
+
+```
+cd rla-es/
+herramientas/make_dict.sh --todas
+```
+
+Todos los ficheros `oxt` y `xpi` están disponibles en el directorio `productos/` de nuestro disco.
+
+### Acciones en Github
+
+A continuación creamos la nueva «release» en Github:
+
 * En la vista __Code__ del proyecto en GitHub, hacer clic en __<n> releases__, en el panel derecho.
 * Pulsar el botón __Draft a new release__.
 * Si el repositorio en GitHub está actualizado con los últimos cambios, al comenzar a escribir el número de versión, debería aparecer la etiqueta que se ha añadido en el repositorio. Se elige o escribe.
 * Rellenar un título del tipo "Versión vM.n.p" y un texto con los últimos cambios.
-* En la parte inferior se pueden subir todos los archivos OXT y XPI. Es posible subir los archivos en varias tandas sucesivas.
+* En la parte inferior se suben todos los archivos OXT y XPI. Es posible subir los archivos en varias tandas sucesivas.
 * Marcar la casilla __This is a pre-release__ para permitir a otros miembros del proyecto probar los OXT/XPI antes de su publicación definitiva.
 * Guardar cambios.
 * Una vez probados los OXT/XPI, se puede editar la _release_ para desmarcar la casilla __This is a pre-release__ y guardar los cambios.
