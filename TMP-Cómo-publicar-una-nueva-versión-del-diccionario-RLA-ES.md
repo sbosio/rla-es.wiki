@@ -4,16 +4,6 @@ La mayoría de este proceso sólo puede seguirse por miembros del proyecto con l
 
 # Lista de pasos previos para publicar una versión del diccionario RLA-ES #
 
-
-
-## Diccionario de sinónimos (openthes-es)
-
-Estas son las instrucciones usadas en origen pero hoy día están obsoletas.
-
-* Descargar la última lista de sinónimos en http://openthes-es.berlios.de/ (este paso y los dos siguientes están en suspenso porque el sitio web citado ha desaparecido).
-* Situar los archivos en ```sinonimos/palabras``` (o `sinonimos`, si no existe el directorio `palabras`).
-* Ejecutar el script PHP `sinonimos/herramientas/checkThesaurus.php` en el directorio donde están los archivos de sinónimos recién descargados y extraídos. Este proceso elimina algunas inconsistencias de los archivos generados en la página oficial.
-
 ## Corrector ortográfico (hunspell-es)
 
 * Se parte de una situación del diccionario en ```ortografia/palabras``` que se considera apta para publicar una nueva versión del diccionario, con todos los cambios subidos al repositorio oficial.
@@ -46,7 +36,7 @@ Instrucciones para preparar el repositorio local:
 
 ```git clone ssh://GerritUser@gerrit.libreoffice.org:29418/dictionaries``` 
 
-donde *GerritUser* es nuestro en la comunidad de desarrollo LibreOffice.
+donde *GerritUser* es nuestro usuario en la comunidad de desarrollo LibreOffice.
 
 Es preciso añadir un *git hook* para que se genere un changeset-id automáticamente:
 
@@ -55,7 +45,7 @@ cd dictionaries/
 gitdir=$(git rev-parse --git-dir); 
 scp -p -P 29418 GerritUser@gerrit.libreoffice.org:hooks/commit-msg ${gitdir}/hooks/
 ```
-donde *GerritUser* es nuestro en la comunidad de desarrollo LibreOffice.
+donde *GerritUser* es nuestro usuario en la comunidad de desarrollo LibreOffice.
 
 No es necesario crear una copia local de `dictionaries` cada vez que publiquemos una versión nueva, pero hay que estar familiarizado con git para asegurarse de que trabajamos con una versión reciente y no causar tropelías.
 
@@ -83,14 +73,17 @@ git push origin hunspell-es-VERSION:refs/for/master
 
 Donde `RUTA_LIBREOFFICE` sería, en nuestro ejemplo, `/home/piticli/directorio-arbitrario/dictionaries/` y `VERSION` la actual versión que estamos publicando.
 
-A partir de este momento se lleva a cabo en [gerrit.libreoffice.org](https://gerrit.libreoffice.org) la revisión manual y, en su caso, aceptación, por la comunidad de desarrollo de LibreOffice.
+A partir de este momento se lleva a cabo la revisión manual y, en su caso, aceptación, en [gerrit.libreoffice.org](https://gerrit.libreoffice.org) por la comunidad de desarrollo de LibreOffice.
 
-También es oportuno * escribir en la [lista de localización de LibreOffice.org](https://wiki.documentfoundation.org/Development/Dictionaries "updating dictionaries") anunciando la disponibilidad del parche (en inglés y con CC a Andreas Timar).
+También es oportuno avisar en la [lista de localización de LibreOffice.org](https://wiki.documentfoundation.org/Development/Dictionaries "updating dictionaries") anunciando la disponibilidad del parche (en inglés y con CC a Andreas Timar).
 
 ## Incorporación al catálogo de extensiones
 
+La extensión del corrector está publicada en [Spanish Spellchecker](https://extensions.libreoffice.org/en/extensions/show/spanish-dictionaries). Para publicar una actualización subiremos el fichero `productos/es.oxt` a [https://extensions.libreoffice.org](https://extensions.libreoffice.org)
 
-* Subir los OXT al [catálogo de extensiones de LibreOffice](http://extensions.libreoffice.org/extension-center/spanish-dictionaries). El proceso es relativamente largo y puede llevar perfectamente media hora o más, debido a la cantidad de metadatos que hay que cumplimentar, aunque se ha reducido bastante al subirse únicamente la variante `es` (antes se subían todas las variantes). Se puede establecer un estado de publicación que permite dejar la nueva versión en estado borrador, alfa, beta o candidata final hasta que esté todo completo y correcto.
+El proceso es relativamente largo y puede llevar perfectamente media hora o más, debido a la cantidad de metadatos que hay que cumplimentar, aunque se ha reducido bastante al subirse únicamente la variante `es` (antes se subían todas las variantes). Se puede establecer un estado de publicación que permite dejar la nueva versión en estado borrador, alfa, beta o candidata final hasta que esté todo completo y correcto.
+
+Actualmente la extensión está administrada por @sbosio.
 
 # Mozilla Add-ons
 
