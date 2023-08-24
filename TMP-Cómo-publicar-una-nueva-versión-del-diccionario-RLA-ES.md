@@ -68,7 +68,7 @@ Los recursos RLA-ES se publican en LibreOffice por dos vías:
 
 ## Incorporación a la distribución oficial 
 
-El procedimiento de subida al repositorio _dictionaries_ es muy delicado. Sólo debe aplicarse tras el control de calidad de los nuevos productos. En la práctica, la subida se hace en forma de parche (o «pull-request») mediante el servicio [gerrit.libreoffice.org](https://gerrit.libreoffice.org) y está restringido a personas que tengan permiso de escritura en el mismo (actualmente @RickieES y @olea). Pueden consultarse los detalles técnicos en [https://wiki.documentfoundation.org/Development/gerrit](https://wiki.documentfoundation.org/Development/gerrit).
+El procedimiento de subida al repositorio _dictionaries_ es muy delicado. Sólo debe aplicarse tras el control de calidad de los nuevos productos. En la práctica, la subida se hace en forma de parche (o «pull-request») mediante el servicio [gerrit.libreoffice.org](https://gerrit.libreoffice.org) y está restringido a personas que tengan permiso de escritura en el mismo (actualmente @RickieES y @olea). Los detalles técnicos están disponibles en [https://wiki.documentfoundation.org/Development/gerrit](https://wiki.documentfoundation.org/Development/gerrit).
 
 Instrucciones para preparar el repositorio local:
 
