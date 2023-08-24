@@ -12,7 +12,7 @@ En general, el procedimiento de publicación de una nueva versión está dirigid
 
 Se parte de una situación del diccionario (`ortografia/palabras`) que se considera apta para publicar en una nueva versión con todos los cambios incorporados al repositorio oficial.
 
-Hay que actualizar el número de versión y el resto de la configuración en el fichero `rla-es/.versiones.cfg`. Puede hacerse a mano o usar el asistente:
+Hay que actualizar el número de versión y el resto de la configuración en el fichero `rla-es/.versiones.cfg`. Puede hacerse a mano o con el asistente:
 
 ```
 cd rla-es/
@@ -21,21 +21,21 @@ herramientas/make_dict.sh--configurar
 
 El número de versión tiene la forma `vM.n.p`, donde `M` es el número de versión mayor y `n` el número de versión menor, siendo `p` un número de parcheo opcional. Casi nunca usamos `p`.
 
-A continuación debemos actualizar el fichero ```Changelog.txt``` con nuestro editor de textos favorito. Para preparar el contenido podemos recuperar información del histórico de git con el asistente:
+A continuación actualizaremos el fichero ```rla-es/Changelog.txt``` con nuestro editor de textos favorito. Para preparar el contenido podemos recuperar información del histórico de git con el asistente:
 
 ```
 cd rla-es/
 herramientas/make_dict.sh --changelog
 ```
 
-La publicación de la versión, propiamente dicha, tiene lugar en el repositorio git y se realiza automáticamente con:
+La publicación de la versión, propiamente dicha, tiene lugar en el repositorio git y se realiza asistidamente con:
 
 ```
 cd rla-es/
 herramientas/make_dict.sh --publicar-version
 ```
 
-Ahora todos los cambios habrán quedado [publicados en Github](https://github.com/sbosio/rla-es/tags).
+Ahora todos los cambios habrán quedado [publicados en Github en una nueva rama](https://github.com/sbosio/rla-es/tags).
 
 Y creamos todos los productos finales de la versión (ficheros `oxt` y `xpi`) de todas las variantes dialectales:
 
@@ -44,7 +44,7 @@ cd rla-es/
 herramientas/make_dict.sh --todas
 ```
 
-Todos los ficheros `oxt` y `xpi` están disponibles en el directorio `productos/` de nuestro disco.
+Todos los ficheros `oxt` y `xpi` quedan disponibles en el directorio `productos/` de nuestro disco.
 
 ### Acciones en Github
 
@@ -58,6 +58,8 @@ A continuación creamos la nueva «release» en Github:
 * Marcar la casilla __This is a pre-release__ para permitir a otros miembros del proyecto probar los OXT/XPI antes de su publicación definitiva.
 * Guardar cambios.
 * Una vez probados los OXT/XPI, se puede editar la _release_ para desmarcar la casilla __This is a pre-release__ y guardar los cambios.
+
+De esta manera quedan publicados conjuntamente el código fuente y los productos de cada edición.
 
 # LibreOffice
 
