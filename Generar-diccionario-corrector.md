@@ -150,7 +150,13 @@ Después preparamos un fichero de texto puro, con cualquier editor, que contenga
 hunspell -d tmp/dictionaries/es-MX -l prueba.txt
 ```
 
-Así invocado hunspell sólo devolverá las palabras que no reconozca en el diccionario elegido. El procedimiento puede aplicarse a cualquier variante idiomática.
+Así invocado, hunspell sólo devolverá las palabras que no reconozca en el diccionario elegido. El procedimiento puede aplicarse a cualquier variante idiomática.
+
+También podemos hacer consultas interactivas, en las que hunspell también mostrará información y sugerencias relacionados:
+
+```
+hunspell -d tmp/dictionaries/es-MX 
+```
 
 # Ejemplo de sesión de publicación de nueva edición de los diccionarios
 
