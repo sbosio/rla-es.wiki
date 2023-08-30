@@ -82,8 +82,7 @@ Es preciso añadir un *git hook* para que se genere un changeset-id automáticam
 
 ```
 cd dictionaries/
-gitdir=$(git rev-parse --git-dir); 
-scp -p -P 29418 GerritUser@gerrit.libreoffice.org:hooks/commit-msg ${gitdir}/hooks/
+ f="$(git rev-parse --git-dir)/hooks/commit-msg"; curl -o "$f" https://gerrit.libreoffice.org/tools/hooks/commit-msg ; chmod +x "$f"
 ```
 donde *GerritUser* es nuestro usuario en la comunidad de desarrollo LibreOffice.
 
