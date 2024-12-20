@@ -132,10 +132,11 @@ Actualmente, sabemos con seguridad que se están generando a partir del proyecto
 
 * [es-AR](https://addons.mozilla.org/ES/firefox/addon/diccionario-espa%C3%B1ol-argentina/)
 * [es-CL](https://addons.mozilla.org/ES/firefox/addon/diccionario-de-espa%C3%B1ol-chile/)
+* [es-CO](https://addons.mozilla.org/es/firefox/addon/diccionario-mozilla-es-co/)
 * [es-ES](https://addons.mozilla.org/es/firefox/addon/spanish-spain-dictionary/)
 * [es-MX](https://addons.mozilla.org/ES/firefox/addon/spanish-mexico-dictionary/). 
 
-Dado que ahora los XPI se generan también directamente con el script make_dict.sh, basta con conectarse al listado de envíos de [Mozilla Add-ons](https://addons.mozilla.org/es/developers/addons) para añadir la nueva versión (obviamente, teniendo una cuenta con permisos validos para actualizar el complemento).
+Dado que ahora los XPI se generan también directamente con el script make_dict.sh, basta con conectarse al listado de envíos de [Mozilla Add-ons](https://addons.mozilla.org/es/developers/addons) para añadir la nueva versión (obviamente, teniendo una cuenta con permisos válidos para actualizar el complemento).
 
 # Pasos para actualizar distros Linux:
 
